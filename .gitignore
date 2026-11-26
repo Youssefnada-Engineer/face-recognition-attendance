@@ -1,0 +1,17 @@
+# Local face images; keep only the placeholder in Git.
+known_faces/*
+!known_faces/.gitkeep
+
+# Local attendance log created by the app at runtime.
+attendance.csv
+
+# Generated recognition cache / model artifacts.
+*.pkl
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Temporary uploaded face image written by app.py at runtime.
+temp_input.jpg
